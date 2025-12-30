@@ -1,0 +1,14 @@
+2025-10-14 05:17:36 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=60, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}
+2025-10-14 05:17:47 [main] ERROR o.b.sdk.face.FaceCaptureService - Error during face capture: java.lang.RuntimeException: Capture failed: OBJECT_NOT_FOUND
+java.util.concurrent.ExecutionException: java.lang.RuntimeException: Capture failed: OBJECT_NOT_FOUND
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:396)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2096)
+	at org.biometric.sdk.face.FaceCaptureService.startFaceCapturePreview(FaceCaptureService.java:78)
+	at org.example.Main.main(Main.java:28)
+Caused by: java.lang.RuntimeException: Capture failed: OBJECT_NOT_FOUND
+	at org.biometric.sdk.face.FaceCaptureService.lambda$capture$4(FaceCaptureService.java:148)
+	at java.base/java.lang.Thread.run(Thread.java:1589)
+2025-10-14 05:18:12 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=60, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}
+2025-10-14 07:53:08 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=60, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}
+2025-10-14 09:45:34 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=60, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}
+2025-10-14 09:55:24 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=60, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}

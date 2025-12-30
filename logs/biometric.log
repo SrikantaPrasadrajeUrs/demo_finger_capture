@@ -1,0 +1,6 @@
+2025-10-16 08:00:53 [main] INFO  o.b.sdk.engine.EngineInitializer - Obtained 1 license, failed to obtain license count: 4
+2025-10-16 08:00:53 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=90, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[MANUAL, STREAM]}
+2025-10-16 08:00:54 [main] ERROR o.b.sdk.face.FaceCaptureService - Error during face capture: Media format not found for: MediaFormat{mediaSubtype='1196444237', width=1920, height=1080, frameRate=30.0, aspectRatio='1:1'}
+java.lang.RuntimeException: Media format not found for: MediaFormat{mediaSubtype='1196444237', width=1920, height=1080, frameRate=30.0, aspectRatio='1:1'}
+	at org.biometric.sdk.face.FaceCaptureService.startFaceCapturePreview(FaceCaptureService.java:72)
+	at org.example.Main.main(Main.java:33)

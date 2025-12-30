@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>demo_project</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <!-- Core SDK -->
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-core</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-core.jar</systemPath>-->
+        </dependency>
+
+        <!-- Biometrics -->
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-biometrics</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-biometrics.jar</systemPath>-->
+        </dependency>
+
+        <!-- Biometrics client -->
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-biometrics-client</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-biometrics-client.jar</systemPath>-->
+        </dependency>
+
+        <!-- GUI -->
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-biometrics-gui</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-biometrics-gui.jar</systemPath>-->
+        </dependency>
+
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-gui</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-gui.jar</systemPath>-->
+        </dependency>
+
+        <!-- Licensing -->
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-licensing</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-licensing.jar</systemPath>-->
+        </dependency>
+
+        <!-- Devices -->
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-devices</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-devices.jar</systemPath>-->
+        </dependency>
+
+        <!-- Media -->
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-media</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-media.jar</systemPath>-->
+        </dependency>
+
+        <!-- Media Processing -->
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-media-processing</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-media-processing.jar</systemPath>-->
+        </dependency>
+
+        <!-- Devices sample (optional, only if you use the samples) -->
+        <!--        <dependency>-->
+        <!--            <groupId>com.neurotec</groupId>-->
+        <!--            <artifactId>devices-sample</artifactId>-->
+        <!--            <version>13.1</version>-->
+
+        <!--&lt;!&ndash;            <systemPath>${project.basedir}/lib/devices-sample.jar</systemPath>&ndash;&gt;-->
+        <!--        </dependency>-->
+
+        <!-- JNA -->
+        <dependency>
+            <groupId>net.java.dev.jna</groupId>
+            <artifactId>jna</artifactId>
+            <version>5.13.0</version>
+
+            <!--            <systemPath>${project.basedir}/lib/jna.jar</systemPath>-->
+        </dependency>
+
+        <!-- Neurotec native macOS universal (required for native libraries) -->
+        <dependency>
+            <groupId>com.neurotec</groupId>
+            <artifactId>neurotec-native-macosx-universal</artifactId>
+            <version>13.1</version>
+
+            <!--            <systemPath>${project.basedir}/lib/neurotec-native-macosx-universal.jar</systemPath>-->
+        </dependency>
+
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-core</artifactId>
+            <version>2.19.0</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+            <version>2.17.0</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+            <version>2.0.16</version>
+        </dependency>
+
+        <dependency>
+            <groupId>ch.qos.logback</groupId>
+            <artifactId>logback-classic</artifactId>
+            <version>1.5.16</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+            <version>2.10.1</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.jetbrains</groupId>
+            <artifactId>annotations</artifactId>
+            <version>24.1.0</version>
+            <scope>compile</scope>
+        </dependency>
+
+    </dependencies>
+
+</project>

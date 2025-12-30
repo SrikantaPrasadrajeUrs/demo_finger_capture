@@ -1,0 +1,23 @@
+2025-10-15 09:07:11 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=60, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}
+2025-10-15 09:08:56 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=60, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}
+2025-10-15 09:09:16 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=100, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}
+2025-10-15 09:09:48 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=100, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}
+2025-10-15 09:09:59 [main] ERROR o.b.sdk.face.FaceCaptureService - Error during face capture: java.lang.RuntimeException: Capture failed: BAD_SHARPNESS
+java.util.concurrent.ExecutionException: java.lang.RuntimeException: Capture failed: BAD_SHARPNESS
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:396)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2096)
+	at org.biometric.sdk.face.FaceCaptureService.startFaceCapturePreview(FaceCaptureService.java:78)
+	at org.example.Main.main(Main.java:27)
+Caused by: java.lang.RuntimeException: Capture failed: BAD_SHARPNESS
+	at org.biometric.sdk.face.FaceCaptureService.lambda$capture$4(FaceCaptureService.java:148)
+	at java.base/java.lang.Thread.run(Thread.java:1589)
+2025-10-15 09:10:11 [main] INFO  o.b.sdk.face.FaceCaptureService - Starting face capture with config: FaceCaptureConfig{deviceName='FaceTime HD Camera (Built-in)', templateType=DEFAULT, faceQualityThreshold=100, extractionScenario=OptimizedSpeed, determineAge=true, determineGender=true, detectAllFeaturePoints=true, detectFaceLiveness=false, biometricCaptureOptions=[STREAM]}
+2025-10-15 09:10:33 [main] ERROR o.b.sdk.face.FaceCaptureService - Error during face capture: java.lang.RuntimeException: Capture failed: BAD_SHARPNESS
+java.util.concurrent.ExecutionException: java.lang.RuntimeException: Capture failed: BAD_SHARPNESS
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:396)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2096)
+	at org.biometric.sdk.face.FaceCaptureService.startFaceCapturePreview(FaceCaptureService.java:78)
+	at org.example.Main.main(Main.java:27)
+Caused by: java.lang.RuntimeException: Capture failed: BAD_SHARPNESS
+	at org.biometric.sdk.face.FaceCaptureService.lambda$capture$4(FaceCaptureService.java:148)
+	at java.base/java.lang.Thread.run(Thread.java:1589)
